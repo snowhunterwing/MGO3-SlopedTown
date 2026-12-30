@@ -22,8 +22,6 @@ Sabotage on this map is an alternate version of the mode.
 
 ## Install
 
-**Coming from the July version?** That one replaced the game's own `00.dat` and `01.dat`. Put your original files back first, or use **Verify integrity of game files** in Steam.
-
 1. Install tpp-mod.
 2. Close the game.
 3. Extract the zip into your game folder, usually `C:\Program Files (x86)\Steam\steamapps\common\MGS_TPP`. The `usermaps` and `mods` folders go next to `mgsvmgo.exe`:
