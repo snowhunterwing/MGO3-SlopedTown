@@ -2,7 +2,7 @@
 
 Sloped Town is a custom map for Metal Gear Online 3: a port of Da Ghwandai Khar from Metal Gear Solid V: The Phantom Pain. It is now its own map and no longer replaces Red Fortress.
 
-**[Download the latest version](../../releases)** (`SlopedTown-v43.zip`)
+**[Download the latest version](../../releases)** (`SlopedTown-v4.3.0.zip`)
 
 ## Game modes
 
